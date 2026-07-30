@@ -46,7 +46,7 @@ export const Route = createFileRoute("/")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "LodgingBusiness",
-          name: "NRV Suites & Extended Stay",
+          name: "NRV Suites & Extended Stay Motel",
           telephone: "+1-540-674-0780",
           foundingDate: "2003-01-01",
           address: {
@@ -111,7 +111,7 @@ function Index() {
               NRV SUITES
             </span>
             <span className="mt-1 block eyebrow text-muted-foreground">
-              Dublin, Virginia · Since 2003
+              NRV Suites & Extended Stay Motel · Dublin, Virginia
             </span>
           </div>
           <a
@@ -376,7 +376,7 @@ function Index() {
       <footer className="bg-ink py-10 text-ink-foreground">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-5 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <p className="font-display text-lg font-700">NRV SUITES</p>
+            <p className="font-display text-lg font-700">NRV Suites & Extended Stay Motel</p>
             <p className="text-sm text-ink-foreground/70">
               117 Dominion Drive, Dublin, VA 24084 · {PHONE}
             </p>
